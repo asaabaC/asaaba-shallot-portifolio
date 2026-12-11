@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Asaaba Shallot M.</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">Asaaba <span>Shallot</span></a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="about.html"><i class="fas fa-user"></i> About Me</a></li>
+            <li><a href="projects.html"><i class="fas fa-code"></i> Projects</a></li>
+            <li><a href="dashboard.html"><i class="fas fa-chart-line"></i> Dashboard</a></li>
+            <li><a href="blog.html" class="active"><i class="fas fa-blog"></i> Blog</a></li>
+            <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+        </ul>
+        <a href="contact.html" class="nav-cta"><span class="live-dot"></span> Get In Touch</a>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content" style="max-width:100%; text-align:center;">
+                <h1><i class="fas fa-blog"></i> Blog</h1>
+                <h2>Thoughts on technology, education & community</h2>
+            </div>
+        </section>
+
+        <section>
+            <div class="project-card" style="max-width:800px; margin:0 auto;">
+                <h3>Why I Mentor Young Girls in Coding — And How School Administration Deepened That Calling</h3>
+                <p style="color:var(--text-gray); margin:0.5rem 0 1rem;">Published: December 2026</p>
+                <p>When I first started learning to code at WITU Women in Tech Institute, I never imagined that one day I would combine software development with school administration. Today, as Administrator at Kings Junior School Kyebando and a mentor to young girls in technology, the two roles have become inseparable.</p>
+                <p>There is something profoundly joyful about watching little children smile, grow, and discover new things. At Kings Junior School, I see this every day. Serving these young learners has given me a deeper love for children and a clear understanding of how early exposure to technology can shape confident futures.</p>
+                <p>This experience is what inspired me to create and grow the Girls in Code community on X, which now reaches over 58,000 followers. Through mentoring sessions, I help girls see themselves as capable of building real solutions — not just consuming technology. I also work with parents, sharing my own journey so families can better support their daughters’ interest in coding.</p>
+                <p>Whether I am building a school website, a church platform, or a non-profit system, the same purpose drives me: using technology to create opportunity, especially for the next generation. Seeing children happy and watching young girls gain confidence in code brings me more fulfilment than any project deliverable.</p>
+                <p>If you are a parent, educator, or young girl interested in technology, I would love to connect. The future is brighter when more girls are part of building it.</p>
+                <a href="contact.html" class="project-link"><i class="fas fa-paper-plane"></i> Connect With Me</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="social-links">
+            <a href="https://github.com/dashboard" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://linkedin.com/in/asaabashallot" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="https://twitter.com/asaabashallot" target="_blank"><i class="fab fa-twitter"></i></a>
+        </div>
+        <p>&copy; 2026 Asaaba Shallot M. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('nav-links');
+        hamburger.addEventListener('click', () => navLinks.classList.toggle('active'));
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => navLinks.classList.remove('active'));
+        });
+    </script>
+</body>
+</html>

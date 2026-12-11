@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Asaaba Shallot M.</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">Asaaba <span>Shallot</span></a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="about.html"><i class="fas fa-user"></i> About Me</a></li>
+            <li><a href="projects.html"><i class="fas fa-code"></i> Projects</a></li>
+            <li><a href="dashboard.html" class="active"><i class="fas fa-chart-line"></i> Dashboard</a></li>
+            <li><a href="blog.html"><i class="fas fa-blog"></i> Blog</a></li>
+            <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+        </ul>
+        <a href="contact.html" class="nav-cta"><span class="live-dot"></span> Get In Touch</a>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content" style="max-width:100%; text-align:center;">
+                <h1><i class="fas fa-chart-line"></i> Dashboard</h1>
+                <h2>Overview of impact, projects & community work</h2>
+            </div>
+        </section>
+
+        <section>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <h3><i class="fas fa-school"></i> School Role</h3>
+                    <p>Administrator at <a href="https://kingsjuniorschool.ac.ug/" target="_blank" style="color:var(--accent);">Kings Junior School Kyebando</a></p>
+                </div>
+                <div class="skill-item">
+                    <h3><i class="fas fa-users"></i> Community</h3>
+                    <p>Girls in Code on X — 58K+ followers</p>
+                </div>
+                <div class="skill-item">
+                    <h3><i class="fas fa-laptop-code"></i> Projects</h3>
+                    <p>Multiple live websites for schools, churches & non-profits</p>
+                </div>
+                <div class="skill-item">
+                    <h3><i class="fas fa-heart"></i> Passion</h3>
+                    <p>Nurturing young learners & mentoring girls in coding</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2><i class="fas fa-tasks"></i> Quick Links</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <h3><i class="fas fa-external-link-alt"></i> Kings Junior School</h3>
+                    <p><a href="https://kingsjuniorschool.ac.ug/" target="_blank" class="project-link">Visit School Site</a></p>
+                </div>
+                <div class="skill-item">
+                    <h3><i class="fab fa-twitter"></i> Girls in Code</h3>
+                    <p><a href="https://x.com/AsaabaCharlotte" target="_blank" class="project-link">View on X</a></p>
+                </div>
+                <div class="skill-item">
+                    <h3><i class="fas fa-folder-open"></i> All Projects</h3>
+                    <p><a href="projects.html" class="project-link">Browse Projects</a></p>
+                </div>
+                <div class="skill-item">
+                    <h3><i class="fas fa-blog"></i> Latest Article</h3>
+                    <p><a href="blog.html" class="project-link">Read Blog</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="social-links">
+            <a href="https://github.com/dashboard" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://linkedin.com/in/asaabashallot" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="https://twitter.com/asaabashallot" target="_blank"><i class="fab fa-twitter"></i></a>
+        </div>
+        <p>&copy; 2026 Asaaba Shallot M. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('nav-links');
+        hamburger.addEventListener('click', () => navLinks.classList.toggle('active'));
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => navLinks.classList.remove('active'));
+        });
+    </script>
+</body>
+</html>
